@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "river-jharokha-suite",
+    "name": "River Jharokha Suite",
+    "size": "62 sq.m",
+    "occupancy": "2 Guests",
+    "view": "Betwa River & Cenotaphs",
+    "description": "A carved sandstone jharokha balcony frames the river below, where the Chhatris of Orchha catch the first gold of morning.",
+    "amenities": ["Private river balcony", "Four-poster canopy bed", "Marble rain shower", "Curated minibar"],
+    "price": "from ₹42,000 / night"
+  },
+  {
+    "slug": "fort-view-chamber",
+    "name": "Fort View Chamber",
+    "size": "48 sq.m",
+    "occupancy": "2 Guests",
+    "view": "Orchha Fort Ramparts",
+    "description": "Hand-painted ceiling motifs echo the frescoes of the old palace, framed in deep teak and brushed brass.",
+    "amenities": ["Reading nook", "Soaking tub", "Silk hand-loom textiles", "Evening turndown ritual"],
+    "price": "from ₹34,000 / night"
+  },
+  {
+    "slug": "maharaja-royal-suite",
+    "name": "Maharaja Royal Suite",
+    "size": "110 sq.m",
+    "occupancy": "4 Guests",
+    "view": "Panoramic River & Temple Skyline",
+    "description": "The resort's signature residence, with a private terrace, plunge pool and a butler dedicated to your stay.",
+    "amenities": ["Private plunge pool", "Personal butler", "Separate living pavilion", "Sunset terrace dining"],
+    "price": "from ₹96,000 / night"
+  },
+  {
+    "slug": "courtyard-haveli-room",
+    "name": "Courtyard Haveli Room",
+    "size": "40 sq.m",
+    "occupancy": "2 Guests",
+    "view": "Interior Garden Courtyard",
+    "description": "Set around a fountain courtyard, these rooms offer quiet stone-cool interiors away from the river breeze.",
+    "amenities": ["Courtyard access", "Hand-block textiles", "Reading library nook", "Complimentary tea ceremony"],
+    "price": "from ₹28,000 / night"
+  }
+]

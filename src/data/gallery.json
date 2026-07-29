@@ -1,0 +1,14 @@
+[
+  { "id": 1, "category": "Architecture", "title": "The Cenotaph Skyline" },
+  { "id": 2, "category": "Rooms", "title": "River Jharokha Suite" },
+  { "id": 3, "category": "River", "title": "Dawn on the Betwa" },
+  { "id": 4, "category": "Dining", "title": "Terrace at Dusk" },
+  { "id": 5, "category": "Spa", "title": "The Stone Bath" },
+  { "id": 6, "category": "Weddings", "title": "Vows by the Water" },
+  { "id": 7, "category": "Architecture", "title": "Durbar Hall Frescoes" },
+  { "id": 8, "category": "River", "title": "Floating Lanterns" },
+  { "id": 9, "category": "Rooms", "title": "Maharaja Suite Terrace" },
+  { "id": 10, "category": "Dining", "title": "Bundelkhandi Feast" },
+  { "id": 11, "category": "Spa", "title": "Candlelight Ritual" },
+  { "id": 12, "category": "Weddings", "title": "The Palace Courtyard" }
+]

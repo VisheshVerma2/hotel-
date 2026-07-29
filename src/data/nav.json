@@ -1,0 +1,10 @@
+[
+  { "label": "The Palace", "href": "/about" },
+  { "label": "Rooms & Suites", "href": "/rooms" },
+  { "label": "Dining", "href": "/dining" },
+  { "label": "Spa & Wellness", "href": "/spa" },
+  { "label": "Weddings", "href": "/weddings" },
+  { "label": "Experiences", "href": "/experiences" },
+  { "label": "Gallery", "href": "/gallery" },
+  { "label": "Contact", "href": "/contact" }
+]
